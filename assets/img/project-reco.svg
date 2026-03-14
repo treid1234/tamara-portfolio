@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" rx="28" fill="#0b1220"></rect>
+  <g fill="none" stroke="rgba(255,255,255,.7)" stroke-width="10" stroke-linecap="round">
+    <path d="M220 300c60-110 160-170 290-150 95 15 165 80 190 165"></path>
+    <path d="M230 300c70 55 160 85 265 85 95 0 180-28 255-80"></path>
+  </g>
+  <g fill="rgba(255,255,255,.92)">
+    <circle cx="220" cy="300" r="20"></circle>
+    <circle cx="510" cy="150" r="20"></circle>
+    <circle cx="700" cy="315" r="20"></circle>
+    <circle cx="380" cy="385" r="18" opacity=".85"></circle>
+  </g>
+  <text x="42" y="78" font-size="40" font-family="Arial, sans-serif" fill="white" font-weight="700">Recommendation System</text>
+</svg>

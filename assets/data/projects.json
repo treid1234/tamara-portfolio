@@ -1,0 +1,92 @@
+[
+    {
+        "slug": "homekeep",
+        "name": "HomeKeep",
+        "tagline": "Full-stack home maintenance tracker with properties, tasks, and documents.",
+        "stack": [
+            "React",
+            "Node.js",
+            "Express",
+            "SQLite",
+            "JWT Auth"
+        ],
+        "highlights": [
+            "Authentication and protected routes",
+            "CRUD for properties and maintenance items",
+            "Responsive dashboard UI with a clean layout and reusable components"
+        ],
+        "repo": "https://github.com/treid1234/homekeep",
+        "demo": "",
+        "image": "assets/img/project-homekeep.svg"
+    },
+    {
+        "slug": "country-explorer",
+        "name": "Country Explorer",
+        "tagline": "Interactive country discovery app with API-powered search and detail views.",
+        "stack": [
+            "React",
+            "Vite",
+            "REST APIs"
+        ],
+        "highlights": [
+            "Search, filter, and detail panels",
+            "Async fetching with loading and error states",
+            "Component structure designed for maintainability"
+        ],
+        "repo": "https://github.com/treid1234/country-explorer",
+        "demo": "",
+        "image": "assets/img/project-country.svg"
+    },
+    {
+        "slug": "pocket-pantry",
+        "name": "Pocket Pantry",
+        "tagline": "Mobile pantry organizer focused on fast capture and inventory habits.",
+        "stack": [
+            "React Native",
+            "Expo"
+        ],
+        "highlights": [
+            "Mobile-first UX and clean UI patterns",
+            "Form validation and list management",
+            "Designed for future reminders/notifications"
+        ],
+        "repo": "https://github.com/treid1234",
+        "demo": "",
+        "image": "assets/img/project-pantry.svg"
+    },
+    {
+        "slug": "note-taking-app",
+        "name": "Note-Taking App",
+        "tagline": "Notes app with clean CRUD patterns and server-side structure.",
+        "stack": [
+            "Node.js",
+            "Express",
+            "SQLite/MongoDB"
+        ],
+        "highlights": [
+            "Structured routes/controllers/models",
+            "Environment-based configuration",
+            "Clear setup and maintainable backend patterns"
+        ],
+        "repo": "https://github.com/treid1234",
+        "demo": "",
+        "image": "assets/img/project-notes.svg"
+    },
+    {
+        "slug": "smart-product-recommendation",
+        "name": "Smart Product Recommendation System",
+        "tagline": "Data-structure driven recommender using graphs and heaps.",
+        "stack": [
+            "JavaScript",
+            "Data Structures"
+        ],
+        "highlights": [
+            "Graph-based relationships between products",
+            "Priority-based ranking logic",
+            "Documented time/space complexity and readable implementation"
+        ],
+        "repo": "https://github.com/treid1234",
+        "demo": "",
+        "image": "assets/img/project-reco.svg"
+    }
+]

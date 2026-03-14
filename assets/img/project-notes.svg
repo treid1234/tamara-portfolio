@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" rx="28" fill="#111827"></rect>
+  <path d="M250 90h300l80 80v240a40 40 0 0 1-40 40H250a40 40 0 0 1-40-40V130a40 40 0 0 1 40-40z" fill="rgba(255,255,255,.92)"></path>
+  <path d="M550 90v80h80" fill="rgba(255,111,174,.85)"></path>
+  <rect x="285" y="205" width="330" height="22" rx="11" fill="#7c4dff" opacity=".75"></rect>
+  <rect x="285" y="245" width="300" height="18" rx="9" fill="#7c4dff" opacity=".55"></rect>
+  <rect x="285" y="280" width="270" height="18" rx="9" fill="#7c4dff" opacity=".45"></rect>
+  <text x="42" y="78" font-size="40" font-family="Arial, sans-serif" fill="white" font-weight="700">Note-Taking App</text>
+</svg>

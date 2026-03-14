@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Tamara Reid | Full-Stack Software Developer</title>
+    <meta name="description"
+        content="Portfolio of Tamara Reid, a full-stack software developer building practical web and mobile applications." />
+    <link rel="icon" href="favicon-v2.ico">
+    <link rel="shortcut icon" href="favicon-v2.ico">
+    <link rel="stylesheet" href="assets/css/styles-v2.css" />
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header>
+        <div class="container nav" role="navigation" aria-label="Main">
+            <a class="brand" href="index.html">
+                <span class="logo" aria-hidden="true">
+                    <svg viewBox="0 0 100 100" aria-hidden="true">
+                        <text x="50%" y="58%" text-anchor="middle" font-size="48" font-weight="700"
+                            font-family="Arial, sans-serif" fill="white">TR</text>
+                    </svg>
+                </span>
+                <span class="brand-text">
+                    <div class="name">Tamara Reid</div>
+                    <div class="tag">Full-Stack Software Developer</div>
+                </span>
+            </a>
+
+            <div class="nav-controls">
+                <button id="menuToggle" class="iconbtn menu-toggle" type="button" aria-label="Toggle navigation menu"
+                    aria-expanded="false" aria-controls="siteNav" title="Menu">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" />
+                    </svg>
+                </button>
+
+                <button id="themeToggle" class="iconbtn" type="button" aria-label="Toggle theme" title="Toggle theme">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12Z" stroke="currentColor" stroke-width="2" />
+                    </svg>
+                </button>
+            </div>
+
+            <nav id="siteNav" class="navlinks">
+                <a data-nav href="index.html" aria-current="page">Home</a>
+                <a data-nav href="projects.html">Projects</a>
+                <a data-nav href="about.html">About</a>
+                <a data-nav href="resume.html">Resume</a>
+                <a data-nav href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <div class="container">
+
+            <section class="card pad">
+                <div class="kicker"><span class="dot"></span> Portfolio</div>
+                <h1 class="page-hero">Hi, I’m Tamara Reid.</h1>
+
+                <p class="lead">
+                    I’m a full-stack software developer who builds practical, user-focused web and mobile applications
+                    using JavaScript, React, Node.js, Express, MongoDB, and React Native.
+                </p>
+
+                <p>
+                    I recently completed a software development program and developed projects across full-stack web
+                    development, API integration, mobile application development, and responsive user interfaces.
+                    My work focuses on clear structure, maintainable code, and real-world problem solving.
+                </p>
+
+                <div class="cta-row">
+                    <a class="btn primary" href="projects.html">View Projects</a>
+                    <a class="btn" href="resume.html">View Resume</a>
+                    <a class="btn" href="contact.html">Get in Touch</a>
+                </div>
+            </section>
+
+            <section class="card pad featured-project">
+                <div class="kicker"><span class="dot"></span> Featured Project</div>
+                <h2>HomeKeep – Property Maintenance Tracker</h2>
+
+                <img src="assets/img/homekeep-dashboard.png" alt="HomeKeep dashboard screenshot"
+                    class="featured-image" />
+
+                <p>
+                    HomeKeep is a full-stack web application designed to help homeowners organize property maintenance
+                    records, track repair history, and monitor long-term home expenses in one centralized dashboard.
+                </p>
+
+                <div class="stack">
+                    <span class="badge">React</span>
+                    <span class="badge">Node.js</span>
+                    <span class="badge">Express</span>
+                    <span class="badge">MongoDB</span>
+                    <span class="badge">JWT Auth</span>
+                </div>
+
+                <div class="cta-row">
+                    <a class="btn primary" href="projects.html">View Project Details</a>
+                    <a class="btn" href="https://github.com/treid1234/homekeep" target="_blank" rel="noreferrer">View
+                        GitHub</a>
+                </div>
+            </section>
+
+            <section class="card pad" style="margin-top: 22px;">
+                <div class="kicker"><span class="dot"></span> Tech Stack</div>
+                <h2>Technologies I Work With</h2>
+
+                <div class="stack" style="margin-top: 14px;">
+                    <span class="badge">JavaScript</span>
+                    <span class="badge">React</span>
+                    <span class="badge">React Native</span>
+                    <span class="badge">Node.js</span>
+                    <span class="badge">Express</span>
+                    <span class="badge">MongoDB</span>
+                    <span class="badge">HTML</span>
+                    <span class="badge">CSS</span>
+                    <span class="badge">REST APIs</span>
+                    <span class="badge">GitHub</span>
+                    <span class="badge">Docker</span>
+                    <span class="badge">Postman</span>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-row">
+            <div>
+                <strong>Tamara Reid</strong><br />
+                <small>
+                    Princeton, BC • Pacific Time (PT)<br />
+                    Built with HTML, CSS, and JavaScript • <span id="year"></span>
+                </small>
+
+                <div class="footer-links">
+                    <a href="https://github.com/treid1234" target="_blank" rel="noreferrer">GitHub</a>
+                    &nbsp;•&nbsp;
+                    <a href="https://linkedin.com/in/tamara-r-dev" target="_blank" rel="noreferrer">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main-v2.js"></script>
+</body>
+
+</html>
