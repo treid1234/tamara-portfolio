@@ -5,24 +5,19 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Resume | Tamara Reid</title>
-    <meta name="description" content="Resume of Tamara Reid, Full-Stack Software Developer." />
+    <meta name="description" content="View the resume of Tamara Reid, a full-stack software developer." />
     <link rel="icon" href="favicon-v2.ico">
-    <link rel="shortcut icon" href="favicon-v2.ico">
     <link rel="stylesheet" href="assets/css/styles-v2.css" />
 </head>
 
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
+    <!-- HEADER -->
     <header>
-        <div class="container nav" role="navigation" aria-label="Main">
+        <div class="container nav">
             <a class="brand" href="index.html">
-                <span class="logo" aria-hidden="true">
-                    <svg viewBox="0 0 100 100" aria-hidden="true">
-                        <text x="50%" y="58%" text-anchor="middle" font-size="48" font-weight="700"
-                            font-family="Arial, sans-serif" fill="white">TR</text>
-                    </svg>
-                </span>
+                <span class="logo">TR</span>
                 <span class="brand-text">
                     <div class="name">Tamara Reid</div>
                     <div class="tag">Full-Stack Software Developer</div>
@@ -30,48 +25,37 @@
             </a>
 
             <div class="nav-controls">
-                <button id="menuToggle" class="iconbtn menu-toggle" type="button" aria-label="Toggle navigation menu"
-                    aria-expanded="false" aria-controls="siteNav" title="Menu">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                        <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" />
-                    </svg>
-                </button>
-
-                <button id="themeToggle" class="iconbtn" type="button" aria-label="Toggle theme" title="Toggle theme">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                        <path d="M12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12Z" stroke="currentColor" stroke-width="2" />
-                    </svg>
-                </button>
+                <button id="menuToggle" class="iconbtn">☰</button>
+                <button id="themeToggle" class="iconbtn">☀</button>
             </div>
 
             <nav id="siteNav" class="navlinks">
-                <a data-nav href="index.html">Home</a>
-                <a data-nav href="projects.html">Projects</a>
-                <a data-nav href="about.html">About</a>
-                <a data-nav href="resume.html" aria-current="page">Resume</a>
-                <a data-nav href="contact.html">Contact</a>
+                <a href="index.html">Home</a>
+                <a href="projects.html">Projects</a>
+                <a href="about.html">About</a>
+                <a href="resume.html" aria-current="page">Resume</a>
+                <a href="contact.html">Contact</a>
             </nav>
         </div>
     </header>
 
+    <!-- MAIN -->
     <main id="main">
         <div class="container">
-            <section class="card pad">
-                <div class="kicker">
-                    <span class="dot"></span>
-                    Resume
-                </div>
 
+            <section class="card pad">
+                <div class="kicker"><span class="dot"></span> Resume</div>
                 <h1 class="page-hero">Resume</h1>
 
-                <p class="lead">
-                    View or download my resume below.
+                <p>
+                    View or download my resume below. It highlights my full-stack development projects,
+                    technical skills, and training.
                 </p>
 
+                <!-- ✅ FIXED BUTTONS -->
                 <div class="cta-row">
                     <a class="btn primary" href="assets/resume/tamara-reid-resume.pdf" target="_blank" rel="noreferrer">
-                        View Resume
+                        View PDF
                     </a>
 
                     <a class="btn" href="assets/resume/tamara-reid-resume.pdf" download>
@@ -80,36 +64,33 @@
                 </div>
 
                 <p class="resume-mobile-note">
-                    On mobile, the resume opens best using the View Resume button above.
+                    On smaller screens, the embedded viewer may be hidden. Use the buttons above to open or download.
                 </p>
 
+                <!-- ✅ FIXED IFRAME -->
                 <div class="resume-frame-wrap">
-                    <iframe class="resume-frame" src="assets/resume/tamara-reid-resume.pdf" title="Tamara Reid resume">
+                    <iframe class="resume-frame" src="assets/resume/tamara-reid-resume.pdf" title="Tamara Reid Resume">
                     </iframe>
                 </div>
             </section>
+
         </div>
     </main>
 
+    <!-- FOOTER -->
     <footer>
         <div class="container footer-row">
             <div>
                 <strong>Tamara Reid</strong><br />
                 <small>
-                    Princeton, BC • Pacific Time (PT)<br />
-                    Built with HTML, CSS, and JavaScript • <span id="year"></span>
+                    Princeton, BC • <span id="year"></span>
                 </small>
-
-                <div class="footer-links">
-                    <a href="https://github.com/treid1234" target="_blank" rel="noreferrer">GitHub</a>
-                    &nbsp;•&nbsp;
-                    <a href="https://linkedin.com/in/tamara-r-dev" target="_blank" rel="noreferrer">LinkedIn</a>
-                </div>
             </div>
         </div>
     </footer>
 
     <script src="assets/js/main-v2.js"></script>
+
 </body>
 
 </html>

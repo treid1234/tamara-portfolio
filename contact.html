@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Contact | Tamara Reid</title>
     <meta name="description"
-        content="Contact Tamara Reid regarding software development opportunities or collaboration." />
+        content="Contact Tamara Reid, a full-stack software developer building practical web and mobile applications." />
     <link rel="icon" href="favicon-v2.ico">
     <link rel="shortcut icon" href="favicon-v2.ico">
     <link rel="stylesheet" href="assets/css/styles-v2.css" />
@@ -58,43 +58,81 @@
 
     <main id="main">
         <div class="container">
+
             <section class="card pad">
                 <div class="kicker"><span class="dot"></span> Contact</div>
-                <h1 class="page-hero">Get In Touch</h1>
+                <h1 class="page-hero">Let’s Connect</h1>
 
-                <p class="lead">
-                    If you would like to connect about opportunities, projects, or collaboration, please use the form
-                    below.
+                <p>
+                    I’m actively pursuing software development opportunities and would be happy to connect about junior
+                    full-stack, frontend, or backend roles.
                 </p>
 
                 <p>
-                    Your message will be sent directly to me and I will respond as soon as possible.
+                    If you’d like to discuss an opportunity, collaboration, or my portfolio projects, you can use the
+                    contact form below.
                 </p>
+            </section>
 
-                <form action="https://formspree.io/f/meezjwqy" method="POST" class="contact-form">
-                    <div class="grid cols-2">
+            <section class="grid cols-2" style="margin-top: 22px;">
+                <section class="card pad">
+                    <div class="kicker"><span class="dot"></span> Contact Form</div>
+                    <h2>Send a Message</h2>
+
+                    <form class="contact-form" action="https://formspree.io/f/meezjwqy" method="POST">
                         <div class="field">
                             <label for="name">Name</label>
-                            <input class="input" type="text" id="name" name="name" required>
+                            <input class="input" type="text" id="name" name="name" placeholder="Your name" required />
                         </div>
 
                         <div class="field">
                             <label for="email">Email</label>
-                            <input class="input" type="email" id="email" name="email" required>
+                            <input class="input" type="email" id="email" name="email" placeholder="Your email"
+                                required />
                         </div>
+
+                        <div class="field">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="6" placeholder="Your message"
+                                required></textarea>
+                        </div>
+
+                        <div class="cta-row">
+                            <button class="btn primary" type="submit">Send Message</button>
+                        </div>
+                    </form>
+                </section>
+
+                <section class="card pad">
+                    <div class="kicker"><span class="dot"></span> Availability</div>
+                    <h2>Opportunities</h2>
+
+                    <p>
+                        I’m interested in opportunities where I can contribute to real products, continue growing as a
+                        developer, and collaborate with experienced teams.
+                    </p>
+
+                    <p>
+                        Areas of interest include:
+                    </p>
+
+                    <div class="stack" style="margin-top: 12px;">
+                        <span class="badge">Full-Stack Development</span>
+                        <span class="badge">Frontend Development</span>
+                        <span class="badge">Backend Development</span>
+                        <span class="badge">React</span>
+                        <span class="badge">Node.js</span>
+                        <span class="badge">APIs</span>
+                        <span class="badge">PostgreSQL</span>
                     </div>
 
-                    <div class="field">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="6" required></textarea>
+                    <div class="cta-row">
+                        <a class="btn" href="resume.html">View Resume</a>
+                        <a class="btn" href="projects.html">View Projects</a>
                     </div>
-
-                    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
-                    <input type="hidden" name="_subject" value="Portfolio Contact Form Submission" />
-
-                    <button type="submit" class="btn primary">Send Message</button>
-                </form>
+                </section>
             </section>
+
         </div>
     </main>
 

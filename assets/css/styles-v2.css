@@ -43,7 +43,7 @@ body {
 
 body {
     margin: 0;
-    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
     background:
         radial-gradient(1200px 600px at 80% 0%, rgba(255, 111, 174, .18), transparent 60%),
         radial-gradient(900px 500px at 10% 20%, rgba(124, 77, 255, .16), transparent 55%),
@@ -90,7 +90,7 @@ a {
 header {
     position: sticky;
     top: 0;
-    z-index: 50;
+    z-index: 9999;
     backdrop-filter: blur(10px);
     background: linear-gradient(to bottom, rgba(0, 0, 0, .4), rgba(0, 0, 0, 0));
     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
@@ -209,6 +209,7 @@ header {
     cursor: pointer;
     text-align: center;
     width: 100%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn.primary {
@@ -216,6 +217,11 @@ header {
     background: linear-gradient(135deg, var(--accentA), var(--accentB));
     color: white;
     box-shadow: 0 12px 26px rgba(0, 0, 0, .4);
+}
+
+.btn.primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, .5);
 }
 
 .iconbtn {
@@ -297,12 +303,22 @@ h3 {
 
 .featured-project {
     margin-top: 22px;
+    position: relative;
+    overflow: hidden;
+}
+
+.featured-project::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at top right, rgba(124, 77, 255, 0.15), transparent 60%);
+    pointer-events: none;
 }
 
 .featured-image {
     width: 100%;
     display: block;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 16 / 9;
     object-fit: cover;
     object-position: center;
     border-radius: 10px;
@@ -333,6 +349,11 @@ h3 {
     display: flex;
     flex-direction: column;
     min-width: 0;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project:hover {
+    transform: translateY(-4px);
 }
 
 .project img {
@@ -343,6 +364,11 @@ h3 {
     object-position: center;
     border-bottom: 1px solid var(--border);
     background: var(--panel2);
+    transition: transform 0.3s ease;
+}
+
+.project:hover img {
+    transform: scale(1.03);
 }
 
 .project .body {
@@ -365,10 +391,11 @@ h3 {
     font-size: 12px;
     padding: 7px 9px;
     border-radius: 999px;
-    background: var(--panel2);
+    background: rgba(255, 255, 255, 0.05);
     border: 1px solid var(--border);
     color: var(--muted);
     max-width: 100%;
+    backdrop-filter: blur(6px);
 }
 
 .project .actions {
@@ -436,6 +463,80 @@ footer {
 
 .footer-links {
     margin-top: 10px;
+}
+
+/* ===============================
+   SAFE PROJECT CAROUSEL
+================================ */
+
+.project-carousel {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-bottom: 1px solid var(--border);
+    background: var(--panel2);
+}
+
+.project-carousel-track {
+    display: flex;
+    width: 100%;
+    transition: transform 0.35s ease;
+}
+
+.project-carousel-track img {
+    width: 100%;
+    flex: 0 0 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carousel-btn.prev {
+    left: 8px;
+}
+
+.carousel-btn.next {
+    right: 8px;
+}
+
+.carousel-dots {
+    position: absolute;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 6px;
+    z-index: 5;
+}
+
+.carousel-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    border: none;
+    cursor: pointer;
+}
+
+.carousel-dot.is-active {
+    background: #fff;
 }
 
 @media (min-width: 640px) {

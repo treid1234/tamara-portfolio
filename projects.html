@@ -9,6 +9,95 @@
     <link rel="icon" href="favicon-v2.ico">
     <link rel="shortcut icon" href="favicon-v2.ico">
     <link rel="stylesheet" href="assets/css/styles-v2.css" />
+
+    <style>
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 22px;
+        }
+
+        .project.card {
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .project-carousel {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            overflow: hidden;
+            border-bottom: 1px solid var(--border);
+            background: var(--panel2);
+        }
+
+        .project-carousel-track {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.35s ease;
+        }
+
+        .project-carousel-track img {
+            width: 100%;
+            height: 100%;
+            flex: 0 0 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .carousel-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: rgba(0, 0, 0, 0.6);
+            color: white;
+            border: none;
+            cursor: pointer;
+            z-index: 5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            line-height: 1;
+        }
+
+        .carousel-btn.prev {
+            left: 10px;
+        }
+
+        .carousel-btn.next {
+            right: 10px;
+        }
+
+        .carousel-dots {
+            position: absolute;
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 6px;
+            z-index: 5;
+        }
+
+        .carousel-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            border: none;
+            cursor: pointer;
+            padding: 0;
+        }
+
+        .carousel-dot.is-active {
+            background: white;
+        }
+    </style>
 </head>
 
 <body>
@@ -62,84 +151,218 @@
                 <h1 class="page-hero">Selected Work</h1>
 
                 <p class="lead">
-                    Five projects that showcase full-stack development, API integration, mobile development, and
-                    maintainable application structure.
+                    Featured software development projects demonstrating full-stack application design, API integration,
+                    mobile workflows, authentication, data management, and user-focused interface design.
                 </p>
 
                 <div class="project-grid" style="margin-top:22px;">
 
+                    <!-- PupSense -->
                     <article class="project card">
-                        <img src="assets/img/homekeep-dashboard.png" alt="HomeKeep dashboard screenshot" />
+                        <div class="project-carousel" data-carousel>
+                            <div class="project-carousel-track">
+                                <img src="assets/img/pupsense-dashboard.png" alt="PupSense dashboard screenshot" />
+                                <img src="assets/img/pupsense-insight.png" alt="PupSense AI insight screenshot" />
+                                <img src="assets/img/pupsense-documents.png"
+                                    alt="PupSense document management screenshot" />
+                                <img src="assets/img/pupsense-reminders.png" alt="PupSense reminders screenshot" />
+                            </div>
+
+                            <button class="carousel-btn prev" type="button"
+                                aria-label="Previous PupSense image">‹</button>
+                            <button class="carousel-btn next" type="button" aria-label="Next PupSense image">›</button>
+
+                            <div class="carousel-dots" aria-label="PupSense screenshots">
+                                <button class="carousel-dot is-active" type="button"
+                                    aria-label="Go to slide 1"></button>
+                                <button class="carousel-dot" type="button" aria-label="Go to slide 2"></button>
+                                <button class="carousel-dot" type="button" aria-label="Go to slide 3"></button>
+                                <button class="carousel-dot" type="button" aria-label="Go to slide 4"></button>
+                            </div>
+                        </div>
+
+                        <div class="body">
+                            <h3>PupSense</h3>
+                            <p>
+                                Designed and built a full-stack pet wellness platform that centralizes dog profiles,
+                                care reminders, vet records, and AI-generated health insights. Implemented secure
+                                authentication, file uploads with categorization, and a PostgreSQL-backed activity feed
+                                to track user interactions. Focused on real-world usability, clean architecture, and
+                                responsive UI design.
+                            </p>
+                            <div class="stack">
+                                <span class="badge">React</span>
+                                <span class="badge">Node.js</span>
+                                <span class="badge">Express</span>
+                                <span class="badge">PostgreSQL</span>
+                                <span class="badge">JWT</span>
+                                <span class="badge">AI Integration</span>
+                                <span class="badge">File Uploads</span>
+                            </div>
+                        </div>
+
+                        <div class="actions">
+                            <a class="btn primary" href="https://github.com/treid1234/pupsense" target="_blank"
+                                rel="noreferrer">GitHub</a>
+                        </div>
+                    </article>
+
+                    <!-- HomeKeep -->
+                    <article class="project card">
+                        <div class="project-carousel" data-carousel>
+                            <div class="project-carousel-track">
+                                <img src="assets/img/homekeep-dashboard.png" alt="HomeKeep dashboard screenshot" />
+                                <img src="assets/img/homekeep-properties.png" alt="HomeKeep properties screenshot" />
+                                <img src="assets/img/homekeep-receipts.png" alt="HomeKeep receipts screenshot" />
+                            </div>
+
+                            <button class="carousel-btn prev" type="button"
+                                aria-label="Previous HomeKeep image">‹</button>
+                            <button class="carousel-btn next" type="button" aria-label="Next HomeKeep image">›</button>
+
+                            <div class="carousel-dots" aria-label="HomeKeep screenshots">
+                                <button class="carousel-dot is-active" type="button"
+                                    aria-label="Go to slide 1"></button>
+                                <button class="carousel-dot" type="button" aria-label="Go to slide 2"></button>
+                                <button class="carousel-dot" type="button" aria-label="Go to slide 3"></button>
+                            </div>
+                        </div>
+
                         <div class="body">
                             <h3>HomeKeep</h3>
                             <p>
-                                Full-stack home maintenance tracker that helps homeowners organize property records,
-                                maintenance history, and household expenses in one place.
+                                Developed a full-stack property and home maintenance tracker that allows users to manage
+                                multiple properties, track maintenance activities, and monitor long-term expenses.
+                                Designed RESTful APIs, implemented secure authentication, and structured data models to
+                                support scalable property management workflows.
                             </p>
                             <div class="stack">
                                 <span class="badge">React</span>
                                 <span class="badge">Node.js</span>
                                 <span class="badge">Express</span>
                                 <span class="badge">MongoDB</span>
-                                <span class="badge">JWT Auth</span>
+                                <span class="badge">JWT</span>
                             </div>
                         </div>
+
                         <div class="actions">
                             <a class="btn primary" href="https://github.com/treid1234/homekeep" target="_blank"
                                 rel="noreferrer">GitHub</a>
                         </div>
                     </article>
 
+                    <!-- Country Explorer -->
                     <article class="project card">
-                        <img src="assets/img/country-explorer-search.png" alt="Country Explorer screenshot" />
+                        <div class="project-carousel" data-carousel>
+                            <div class="project-carousel-track">
+                                <img src="assets/img/country-explorer-search.png"
+                                    alt="Country Explorer search screenshot" />
+                                <img src="assets/img/country-explorer-population.png"
+                                    alt="Country Explorer population screenshot" />
+                            </div>
+
+                            <button class="carousel-btn prev" type="button"
+                                aria-label="Previous Country Explorer image">‹</button>
+                            <button class="carousel-btn next" type="button"
+                                aria-label="Next Country Explorer image">›</button>
+
+                            <div class="carousel-dots" aria-label="Country Explorer screenshots">
+                                <button class="carousel-dot is-active" type="button"
+                                    aria-label="Go to slide 1"></button>
+                                <button class="carousel-dot" type="button" aria-label="Go to slide 2"></button>
+                            </div>
+                        </div>
+
                         <div class="body">
                             <h3>Country Explorer</h3>
                             <p>
-                                Interactive web app that uses a public API to search countries and display useful data
-                                such as region, capital, and population.
+                                Built an interactive web application that integrates with a public REST API to search
+                                and display country data. Implemented dynamic UI rendering, API error handling, and
+                                responsive design to provide a seamless user experience across devices.
                             </p>
                             <div class="stack">
                                 <span class="badge">React</span>
-                                <span class="badge">REST API</span>
                                 <span class="badge">JavaScript</span>
-                                <span class="badge">HTML</span>
-                                <span class="badge">CSS</span>
+                                <span class="badge">REST API</span>
                             </div>
                         </div>
+
                         <div class="actions">
                             <a class="btn primary" href="https://github.com/treid1234/country-explorer" target="_blank"
                                 rel="noreferrer">GitHub</a>
                         </div>
                     </article>
 
+                    <!-- Pocket Pantry -->
                     <article class="project card">
-                        <img src="assets/img/pocket-pantry-list.png" alt="Pocket Pantry mobile app screenshot" />
+                        <div class="project-carousel" data-carousel>
+                            <div class="project-carousel-track">
+                                <img src="assets/img/pocket-pantry-list.png" alt="Pocket Pantry list screenshot" />
+                                <img src="assets/img/pocket-pantry-add-item.png"
+                                    alt="Pocket Pantry add item screenshot" />
+                                <img src="assets/img/pocket-pantry-remove-item.png"
+                                    alt="Pocket Pantry remove item screenshot" />
+                            </div>
+
+                            <button class="carousel-btn prev" type="button"
+                                aria-label="Previous Pocket Pantry image">‹</button>
+                            <button class="carousel-btn next" type="button"
+                                aria-label="Next Pocket Pantry image">›</button>
+
+                            <div class="carousel-dots" aria-label="Pocket Pantry screenshots">
+                                <button class="carousel-dot is-active" type="button"
+                                    aria-label="Go to slide 1"></button>
+                                <button class="carousel-dot" type="button" aria-label="Go to slide 2"></button>
+                                <button class="carousel-dot" type="button" aria-label="Go to slide 3"></button>
+                            </div>
+                        </div>
+
                         <div class="body">
                             <h3>Pocket Pantry</h3>
                             <p>
-                                Mobile inventory application designed to help users track pantry items, add products,
-                                and manage food supplies with a clean mobile-first interface.
+                                Created a mobile inventory management application using React Native and Expo, enabling
+                                users to track pantry items and manage food supplies efficiently. Focused on
+                                mobile-first design, state management, and intuitive user flows.
                             </p>
                             <div class="stack">
                                 <span class="badge">React Native</span>
                                 <span class="badge">Expo</span>
                                 <span class="badge">JavaScript</span>
-                                <span class="badge">Mobile UX</span>
                             </div>
                         </div>
+
                         <div class="actions">
                             <a class="btn primary" href="https://github.com/treid1234/pocket-pantry" target="_blank"
                                 rel="noreferrer">GitHub</a>
                         </div>
                     </article>
 
+                    <!-- Nimbus Notes -->
                     <article class="project card">
-                        <img src="assets/img/notes-editor.png" alt="Nimbus Notes editor screenshot" />
+                        <div class="project-carousel" data-carousel>
+                            <div class="project-carousel-track">
+                                <img src="assets/img/notes-editor.png" alt="Nimbus Notes editor screenshot" />
+                                <img src="assets/img/notes-login.png" alt="Nimbus Notes login screenshot" />
+                            </div>
+
+                            <button class="carousel-btn prev" type="button"
+                                aria-label="Previous Nimbus Notes image">‹</button>
+                            <button class="carousel-btn next" type="button"
+                                aria-label="Next Nimbus Notes image">›</button>
+
+                            <div class="carousel-dots" aria-label="Nimbus Notes screenshots">
+                                <button class="carousel-dot is-active" type="button"
+                                    aria-label="Go to slide 1"></button>
+                                <button class="carousel-dot" type="button" aria-label="Go to slide 2"></button>
+                            </div>
+                        </div>
+
                         <div class="body">
                             <h3>Nimbus Notes</h3>
                             <p>
-                                Notes application with create, edit, and organization workflows designed to support
-                                productivity through a clean and user-friendly interface.
+                                Built a full-stack note-taking application supporting CRUD operations and user
+                                authentication. Designed backend routes and database interactions while ensuring a
+                                clean, responsive frontend experience for managing and organizing notes.
                             </p>
                             <div class="stack">
                                 <span class="badge">Node.js</span>
@@ -148,32 +371,10 @@
                                 <span class="badge">JavaScript</span>
                             </div>
                         </div>
-                        <div class="actions">
-                            <a class="btn primary" href="https://github.com/treid1234/nimbus-notes" target="_blank"
-                                rel="noreferrer">GitHub</a>
-                        </div>
-                    </article>
 
-                    <article class="project card">
-                        <img src="assets/img/product-recommendation-list.png"
-                            alt="Smart Product Recommendation System screenshot" />
-                        <div class="body">
-                            <h3>Smart Product Recommendation System</h3>
-                            <p>
-                                A JavaScript-based application that recommends products based on user input and
-                                selection criteria, demonstrating logic building, conditional rendering, and structured
-                                front-end development.
-                            </p>
-                            <div class="stack">
-                                <span class="badge">JavaScript</span>
-                                <span class="badge">HTML</span>
-                                <span class="badge">CSS</span>
-                                <span class="badge">Recommendation Logic</span>
-                            </div>
-                        </div>
                         <div class="actions">
-                            <a class="btn primary" href="https://github.com/treid1234/smartproductrecommendationsystem"
-                                target="_blank" rel="noreferrer">GitHub</a>
+                            <a class="btn primary" href="https://github.com/treid1234/note_taking_app" target="_blank"
+                                rel="noreferrer">GitHub</a>
                         </div>
                     </article>
 
@@ -201,6 +402,48 @@
     </footer>
 
     <script src="assets/js/main-v2.js"></script>
+
+    <script>
+        document.querySelectorAll("[data-carousel]").forEach((carousel) => {
+            const track = carousel.querySelector(".project-carousel-track");
+            const slides = Array.from(track.children);
+            const prev = carousel.querySelector(".prev");
+            const next = carousel.querySelector(".next");
+            const dots = Array.from(carousel.querySelectorAll(".carousel-dot"));
+
+            let index = 0;
+
+            function update() {
+                track.style.transform = `translateX(-${index * 100}%)`;
+                dots.forEach((dot, i) => {
+                    dot.classList.toggle("is-active", i === index);
+                });
+            }
+
+            if (prev) {
+                prev.addEventListener("click", () => {
+                    index = (index - 1 + slides.length) % slides.length;
+                    update();
+                });
+            }
+
+            if (next) {
+                next.addEventListener("click", () => {
+                    index = (index + 1) % slides.length;
+                    update();
+                });
+            }
+
+            dots.forEach((dot, i) => {
+                dot.addEventListener("click", () => {
+                    index = i;
+                    update();
+                });
+            });
+
+            update();
+        });
+    </script>
 </body>
 
 </html>
